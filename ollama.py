@@ -11,7 +11,7 @@ def get_ai_response(user_input, mode="serious"):
     system_prompt = personalities.get(mode, personalities["default"])
 
     payload = {
-        "model": "llama3.2",   # lightweight model
+        "model": "luna",   # lightweight model
         "prompt": f"{system_prompt}\nUser: {user_input}\nAssistant:"
     }
 
